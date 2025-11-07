@@ -1,10 +1,4 @@
-interface Person {
-  name: string;
-  id: string;
-  displayInfo(): void;
-}
-
-class Lecturer implements Person {
+export class Lecturer {
   name: string;
   id: string;
   department: string;
@@ -15,12 +9,7 @@ class Lecturer implements Person {
     this.department = department;
   }
 
-  displayInfo(): void {
-    console.log(`Name: ${this.name}`);
-    console.log(`ID: ${this.id}`);
-    console.log(`Department: ${this.department}`);
+  displayRole(): void {
+    console.log(`Lecturer: ${this.name}, Department: ${this.department}`);
   }
 }
-
-const lec1 = new Lecturer("Mr. Azmi", "L001", "Computing");
-lec1.displayInfo();

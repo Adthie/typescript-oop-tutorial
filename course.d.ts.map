@@ -1,0 +1,1 @@
+{"version":3,"file":"course.d.ts","sourceRoot":"","sources":["course.ts"],"names":[],"mappings":"AAAA,8BAAsB,MAAM;IAC1B,SAAS,CAAC,IAAI,EAAE,MAAM,CAAC;IACvB,SAAS,CAAC,KAAK,EAAE,MAAM,CAAC;gBAEZ,IAAI,EAAE,MAAM,EAAE,KAAK,EAAE,MAAM;IAKvC,QAAQ,CAAC,aAAa,IAAI,IAAI;CAC/B"}

@@ -1,22 +1,6 @@
-class Student {
-  private name: string;
-  private matric: string;
-  private course: string;
+import { Student } from "./student";
 
-  constructor(name: string, matric: string, course: string) {
-    this.name = name;
-    this.matric = matric;
-    this.course = course;
-  }
-
-  displayInfo(): void {
-    console.log(`Name: ${this.name}`);
-    console.log(`Matric: ${this.matric}`);
-    console.log(`Course: ${this.course}`);
-  }
-}
-
-class GraduateStudent extends Student {
+export class GraduateStudent extends Student {
   private thesisTitle: string;
 
   constructor(name: string, matric: string, course: string, thesisTitle: string) {

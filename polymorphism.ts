@@ -6,27 +6,23 @@ abstract class Person {
 
 class Student extends Person {
   displayRole(): void {
-    console.log(`${this.name} is a student.`);
-  }
-}
-
-class Lecturer extends Person {
-  displayRole(): void {
-    console.log(`${this.name} is a lecturer.`);
+    console.log(`${this.name} is a Student`);
   }
 }
 
 class Staff extends Person {
   displayRole(): void {
-    console.log(`${this.name} is a staff member.`);
+    console.log(`${this.name} is a Staff`);
   }
 }
 
-// Polymorphism in action
+// Import the real Lecturer class from lecturer.ts
+import { Lecturer } from "./lecturer";
+
 const people: Person[] = [
-  new Student("Aina"),
-  new Lecturer("Mr. Azmi"),
-  new Staff("Siti")
+  new Student("John"),
+  new Staff("Jane"),
+  new Lecturer("Mr. Azmi", "L001", "SOC")
 ];
 
 for (const person of people) {
